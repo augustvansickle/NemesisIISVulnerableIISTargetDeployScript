@@ -1,5 +1,14 @@
 #!/usr/bin/env python3
-"""NemesIIS (CVE-2026-142748) exposure scanner - self-contained, no exploit kit.
+"""
+ _   _                           ___ ___ ____
+| \ | | ___ _ __ ___   ___  ___|_ _|_ _/ ___|
+|  \| |/ _ \ '_ ` _ \ / _ \/ __|| | | |\___ \\
+| |\  |  __/ | | | | |  __/\__ \| | | | ___) |
+|_| \_|\___|_| |_| |_|\___||___/___|___|____/
+
+CVE-2026-142748  |  By August Vansickle
+
+NemesIIS (CVE-2026-142748) exposure scanner - self-contained, no exploit kit.
 Single-file, stdlib-only. Confirms CVE-2026-142748 on IIS / ASP.NET Framework
 hosts by a SAFE execution oracle: the only injected VB sets a random response
 header (X-Nemesiis) and ends the request. There is NO command, shell, file-write,

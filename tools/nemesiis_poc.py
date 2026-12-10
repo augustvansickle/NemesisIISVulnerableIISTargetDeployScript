@@ -295,7 +295,19 @@ def attempt(host, port, tls, request, timeout, insecure, verbose, nonce=None):
     return parts[1] if len(parts) > 1 and parts[1].isdigit() else None
 
 
+BANNER = r"""
+ _   _                           ___ ___ ____
+| \ | | ___ _ __ ___   ___  ___|_ _|_ _/ ___|
+|  \| |/ _ \ '_ ` _ \ / _ \/ __|| | | |\___ \
+| |\  |  __/ | | | | |  __/\__ \| | | | ___) |
+|_| \_|\___|_| |_| |_|\___||___/___|___|____/
+
+CVE-2026-142748  |  By August Vansickle
+"""
+
+
 def main():
+    print(BANNER)
     parser = argparse.ArgumentParser(
         description="CVE-2026-142748 (NemesIIS) PoC: one GET request; prints "
                     "NEMESIIS-RCE:<hostname> when the injected VB.NET runs. "
